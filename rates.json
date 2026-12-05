@@ -1,0 +1,776 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-05T15:53:07.836Z",
+  "banks": [
+    {
+      "id": "nbe",
+      "name": "National Bank of Ethiopia",
+      "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "status": "ok",
+      "sourceDate": "2026-12-04"
+    },
+    {
+      "id": "cbe",
+      "name": "Commercial Bank of Ethiopia",
+      "nameAm": "",
+      "sourceUrl": "https://combanketh.et/cbeapi/daily-exchange-rates",
+      "status": "unavailable",
+      "sourceDate": null,
+      "note": "https://combanketh.et/cbeapi/daily-exchange-rates?_sort=Date:DESC&_limit=1: fetch failed (after 3 tries)"
+    },
+    {
+      "id": "amhara",
+      "name": "Amhara Bank",
+      "nameAm": "",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/",
+      "status": "ok",
+      "sourceDate": "2026-12-05"
+    },
+    {
+      "id": "nib",
+      "name": "Nib International Bank",
+      "nameAm": "ንብ ኢንተርናሽናል ባንክ",
+      "sourceUrl": "https://www.nibbanksc.com/",
+      "status": "ok",
+      "sourceDate": "2026-12-05"
+    },
+    {
+      "id": "dashen",
+      "name": "Dashen Bank",
+      "nameAm": "",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/",
+      "status": "ok",
+      "sourceDate": "2026-12-05"
+    },
+    {
+      "id": "boa",
+      "name": "Bank of Abyssinia",
+      "nameAm": "",
+      "sourceUrl": "https://www.bankofabyssinia.com/exchange-rate-2/",
+      "status": "unavailable",
+      "sourceDate": null,
+      "note": "BoA: date not found"
+    }
+  ],
+  "rates": [
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "USD",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 161.4901,
+      "indicativeSelling": 163.105
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "GBP",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 209.5496,
+      "indicativeSelling": 211.645
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "CHF",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 189.9213,
+      "indicativeSelling": 191.8205
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "SEK",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 15.5773,
+      "indicativeSelling": 15.7331
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "NOK",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 16.3385,
+      "indicativeSelling": 16.5019
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "DKK",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 23.3712,
+      "indicativeSelling": 23.6049
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "DJF",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 0.9045,
+      "indicativeSelling": 0.9316
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "INR",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 1.7366,
+      "indicativeSelling": 1.7539
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "KES",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 1.2398,
+      "indicativeSelling": 1.277
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "JPY",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 1.0054,
+      "indicativeSelling": 1.0154
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "CAD",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 113.1358,
+      "indicativeSelling": 114.2672
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "AUD",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 106.8419,
+      "indicativeSelling": 107.9103
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "SAR",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 43.0216,
+      "indicativeSelling": 43.4518
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "AED",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 43.9692,
+      "indicativeSelling": 44.4089
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "EUR",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 174.6515,
+      "indicativeSelling": 176.3981
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "XDR",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 216.0899,
+      "indicativeSelling": 218.2508
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "ZAR",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 9.2824,
+      "indicativeSelling": 9.3752
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "CNY",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 24.2459,
+      "indicativeSelling": 24.4884
+    },
+    {
+      "bank": {
+        "id": "nbe",
+        "name": "National Bank of Ethiopia",
+        "nameAm": "የኢትዮጵያ ብሔራዊ ባንክ"
+      },
+      "currency": "KWD",
+      "sourceDate": "2026-12-04",
+      "sourceUrl": "https://api.nbe.gov.et/api/get-exchange-rates",
+      "indicativeBuying": 521.6938,
+      "indicativeSelling": 526.9107
+    },
+    {
+      "bank": {
+        "id": "amhara",
+        "name": "Amhara Bank"
+      },
+      "currency": "USD",
+      "cashBuying": 162.4049,
+      "cashSelling": 165.653,
+      "transactionalBuying": 162.4049,
+      "transactionalSelling": 165.653,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/"
+    },
+    {
+      "bank": {
+        "id": "amhara",
+        "name": "Amhara Bank"
+      },
+      "currency": "GBP",
+      "cashBuying": 210.8665,
+      "cashSelling": 215.0839,
+      "transactionalBuying": 210.8665,
+      "transactionalSelling": 215.0839,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/"
+    },
+    {
+      "bank": {
+        "id": "amhara",
+        "name": "Amhara Bank"
+      },
+      "currency": "EUR",
+      "cashBuying": 187.4081,
+      "cashSelling": 191.1563,
+      "transactionalBuying": 187.4081,
+      "transactionalSelling": 191.1563,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/"
+    },
+    {
+      "bank": {
+        "id": "amhara",
+        "name": "Amhara Bank"
+      },
+      "currency": "CAD",
+      "cashBuying": 113.8006,
+      "cashSelling": 116.0767,
+      "transactionalBuying": 113.8006,
+      "transactionalSelling": 116.0767,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/"
+    },
+    {
+      "bank": {
+        "id": "amhara",
+        "name": "Amhara Bank"
+      },
+      "currency": "AED",
+      "cashBuying": 44.2195,
+      "cashSelling": 45.1039,
+      "transactionalBuying": 44.2195,
+      "transactionalSelling": 45.1039,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/"
+    },
+    {
+      "bank": {
+        "id": "amhara",
+        "name": "Amhara Bank"
+      },
+      "currency": "SAR",
+      "cashBuying": 43.271,
+      "cashSelling": 44.1365,
+      "transactionalBuying": 43.271,
+      "transactionalSelling": 44.1365,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/"
+    },
+    {
+      "bank": {
+        "id": "amhara",
+        "name": "Amhara Bank"
+      },
+      "currency": "JPY",
+      "transactionalBuying": 1.07,
+      "transactionalSelling": 1.0914,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/"
+    },
+    {
+      "bank": {
+        "id": "amhara",
+        "name": "Amhara Bank"
+      },
+      "currency": "CNY",
+      "transactionalBuying": 24.3866,
+      "transactionalSelling": 24.8743,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.amharabank.com.et/daily-exchange-rate/"
+    },
+    {
+      "bank": {
+        "id": "nib",
+        "name": "Nib International Bank",
+        "nameAm": "ንብ ኢንተርናሽናል ባንክ"
+      },
+      "currency": "USD",
+      "cashBuying": 161.8538,
+      "cashSelling": 165.0909,
+      "transactionalBuying": 161.8538,
+      "transactionalSelling": 165.0909,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.nibbanksc.com/"
+    },
+    {
+      "bank": {
+        "id": "nib",
+        "name": "Nib International Bank",
+        "nameAm": "ንብ ኢንተርናሽናል ባንክ"
+      },
+      "currency": "GBP",
+      "cashBuying": 214.1164,
+      "cashSelling": 218.3987,
+      "transactionalBuying": 214.1164,
+      "transactionalSelling": 218.3987,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.nibbanksc.com/"
+    },
+    {
+      "bank": {
+        "id": "nib",
+        "name": "Nib International Bank",
+        "nameAm": "ንብ ኢንተርናሽናል ባንክ"
+      },
+      "currency": "EUR",
+      "cashBuying": 187.4267,
+      "cashSelling": 191.1752,
+      "transactionalBuying": 187.4267,
+      "transactionalSelling": 191.1752,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.nibbanksc.com/"
+    },
+    {
+      "bank": {
+        "id": "nib",
+        "name": "Nib International Bank",
+        "nameAm": "ንብ ኢንተርናሽናል ባንክ"
+      },
+      "currency": "CHF",
+      "cashBuying": 193.0738,
+      "cashSelling": 196.9353,
+      "transactionalBuying": 193.0738,
+      "transactionalSelling": 196.9353,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.nibbanksc.com/"
+    },
+    {
+      "bank": {
+        "id": "nib",
+        "name": "Nib International Bank",
+        "nameAm": "ንብ ኢንተርናሽናል ባንክ"
+      },
+      "currency": "CAD",
+      "cashBuying": 113.5657,
+      "cashSelling": 115.837,
+      "transactionalBuying": 113.5657,
+      "transactionalSelling": 115.837,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.nibbanksc.com/"
+    },
+    {
+      "bank": {
+        "id": "nib",
+        "name": "Nib International Bank",
+        "nameAm": "ንብ ኢንተርናሽናል ባንክ"
+      },
+      "currency": "AED",
+      "cashBuying": 44.0682,
+      "cashSelling": 44.9496,
+      "transactionalBuying": 44.0682,
+      "transactionalSelling": 44.9496,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.nibbanksc.com/"
+    },
+    {
+      "bank": {
+        "id": "nib",
+        "name": "Nib International Bank",
+        "nameAm": "ንብ ኢንተርናሽናል ባንክ"
+      },
+      "currency": "SAR",
+      "cashBuying": 43.1127,
+      "cashSelling": 43.975,
+      "transactionalBuying": 43.1127,
+      "transactionalSelling": 43.975,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://www.nibbanksc.com/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "USD",
+      "transactionalBuying": 161.1787,
+      "transactionalSelling": 164.4023,
+      "cashBuying": 161.1787,
+      "cashSelling": 164.4023,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "GBP",
+      "transactionalBuying": 212.846,
+      "transactionalSelling": 217.1029,
+      "cashBuying": 212.846,
+      "cashSelling": 217.1029,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "AED",
+      "transactionalBuying": 46.1934,
+      "transactionalSelling": 47.1173,
+      "cashBuying": 46.1934,
+      "cashSelling": 47.1173,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "EUR",
+      "transactionalBuying": 187.2025,
+      "transactionalSelling": 190.9465,
+      "cashBuying": 187.2025,
+      "cashSelling": 190.9465,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "CHF",
+      "transactionalBuying": 204.4831,
+      "transactionalSelling": 208.5728,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "KES",
+      "transactionalBuying": 1.2141,
+      "transactionalSelling": 1.2384,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "ZAR",
+      "transactionalBuying": 8.7343,
+      "transactionalSelling": 8.909,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "SEK",
+      "transactionalBuying": 14.878,
+      "transactionalSelling": 15.1756,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "JPY",
+      "transactionalBuying": 1.0625,
+      "transactionalSelling": 1.0838,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "CAD",
+      "cashBuying": 116.6427,
+      "cashSelling": 118.9756,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "SAR",
+      "cashBuying": 45.2519,
+      "cashSelling": 46.1569,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    },
+    {
+      "bank": {
+        "id": "dashen",
+        "name": "Dashen Bank"
+      },
+      "currency": "CNY",
+      "cashBuying": 22.3617,
+      "cashSelling": 22.8089,
+      "sourceDate": "2026-12-05",
+      "sourceUrl": "https://dashenbanksc.com/daily-exchange-rates/"
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "cbe",
+      "name": "Commercial Bank of Ethiopia",
+      "nameAm": "",
+      "reason": "Could not read today: https://combanketh.et/cbeapi/daily-exchange-rates?_sort=Date:DESC&_limit=1: fetch failed (after 3 tries)"
+    },
+    {
+      "id": "boa",
+      "name": "Bank of Abyssinia",
+      "nameAm": "",
+      "reason": "Could not read today: BoA: date not found"
+    },
+    {
+      "id": "awash",
+      "name": "Awash Bank",
+      "nameAm": "",
+      "reason": "Rates load by script with a security token; needs a headless browser"
+    },
+    {
+      "id": "zemen",
+      "name": "Zemen Bank",
+      "nameAm": "",
+      "reason": "Rates load by script after the page opens; no stable source found"
+    },
+    {
+      "id": "coopbankoromia",
+      "name": "Cooperative Bank of Oromia",
+      "nameAm": "",
+      "reason": "Page takes about 40 seconds to answer; parser not built yet"
+    },
+    {
+      "id": "oromia",
+      "name": "Oromia Bank",
+      "nameAm": "",
+      "reason": "Website not reachable from our server"
+    },
+    {
+      "id": "wegagen",
+      "name": "Wegagen Bank",
+      "nameAm": "",
+      "reason": "Website blocks automatic readers; parser not built yet"
+    },
+    {
+      "id": "hibret",
+      "name": "Hibret Bank",
+      "nameAm": "",
+      "reason": "Slow site and only 4 currencies; parser not built yet"
+    },
+    {
+      "id": "bunna",
+      "name": "Bunna Bank",
+      "nameAm": "",
+      "reason": "Table has missing rows and no clear date; parser not built yet"
+    },
+    {
+      "id": "abay",
+      "name": "Abay Bank",
+      "nameAm": "",
+      "reason": "Two tables with different dates and gaps; parser not built yet"
+    },
+    {
+      "id": "enat",
+      "name": "Enat Bank",
+      "nameAm": "",
+      "reason": "Rates sit in tabs; parser not built yet"
+    },
+    {
+      "id": "berhan",
+      "name": "Berhan Bank",
+      "nameAm": "",
+      "reason": "Parser not built yet (no cash and transaction split on the page)"
+    },
+    {
+      "id": "siinqee",
+      "name": "Siinqee Bank",
+      "nameAm": "",
+      "reason": "Parser not built yet"
+    },
+    {
+      "id": "lion",
+      "name": "Lion International Bank",
+      "nameAm": "",
+      "reason": "Website not reachable from our server"
+    },
+    {
+      "id": "global",
+      "name": "Global Bank Ethiopia",
+      "nameAm": "",
+      "reason": "Website not reachable from our server"
+    },
+    {
+      "id": "addis",
+      "name": "Addis International Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "ahadu",
+      "name": "Ahadu Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "tsehay",
+      "name": "Tsehay Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "hijra",
+      "name": "Hijra Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "zamzam",
+      "name": "ZamZam Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "gohbetoch",
+      "name": "Goh Betoch Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "tsedey",
+      "name": "Tsedey Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "gadaa",
+      "name": "Gadaa Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "rammis",
+      "name": "Rammis Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    },
+    {
+      "id": "shabelle",
+      "name": "Shabelle Bank",
+      "nameAm": "",
+      "reason": "Not checked yet"
+    }
+  ]
+}
